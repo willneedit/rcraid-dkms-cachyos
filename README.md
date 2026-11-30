@@ -9,7 +9,7 @@ Changes in this fork:
 
 # Prerequites
 - DKMS
-- **Current/matching** linux kernel headers available
+- **Current/matching** linux kernel headers available - likely `linux-cachyos-headers` or `linux-cachyos-lts-headers`
 - The AMD RAID driver zip file itself, available from...
   - https://www.amd.com/en/support/downloads/previous-drivers.html/chipsets/am4/x370.html , or
   - https://archive.org/details/raid_linux_driver_8_01_00_039_public
