@@ -6,6 +6,7 @@ pkgbase = rcraid-dkms
 	arch = i686
 	arch = x86_64
 	license = GPL2
+	makedepends = linux-headers
 	makedepends = clang
 	makedepends = llvm
 	makedepends = lld
