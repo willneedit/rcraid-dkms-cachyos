@@ -1,5 +1,11 @@
 # rcraid-dkms-arch
 
+## Before you consider using it...
+
+**WARNING:** The vanilla CachyOS kernel comes with the AHCI driver **built-in**, and it conflicts with this one, and there is NO WAY, short of compiling a custom kernel, to make this driver work!
+
+**WARNING:** As with other DKMS driven kernel modules, the EAC kernel will refuse to load this module, rendering your Linux installation on the RAID drive unbootable.
+
 Fork of original repo: https://github.com/FritzOnFire/rcraid-dkms-arch , with changes from https://github.com/Linux123123/rcraid-dkms-cachyos
 
 Changes in this fork:
