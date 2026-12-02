@@ -47,8 +47,8 @@ md5sums=('f5692d2ef952f8c903af90cdd9eb3ce6'
          '8843beaa9a544bfb5ac6c288a322cb9f'
          'ea3b996a096c3d3360daba6f89844726'
          'eb43cd49bf9e312f37a25a79f0b65373'
-		 'aedd3b0832b9c0b355ae4bffd4c263fe'
-		 '15abdf590dba1315a64b0dd9484b7d98')
+         'aedd3b0832b9c0b355ae4bffd4c263fe'
+         'ced4d8fb42d660ebe13fcbf2d862ca46')
 
 prepare() {
 	:
